@@ -7,7 +7,8 @@
       "Bash(Remove-Item \"C:\\\\Users\\\\guybr\\\\Desktop\\\\online notebook\\\\compass-alliance-game\\\\index.html\" -Force)",
       "Bash(Remove-Item \"C:\\\\Users\\\\guybr\\\\Desktop\\\\online notebook\\\\compass-alliance-game\\\\server.js\" -Force)",
       "Bash(Write-Host \"Deleted\")",
-      "Bash(npx tsc *)"
+      "Bash(npx tsc *)",
+      "Bash(npm i *)"
     ]
   }
 }

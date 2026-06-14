@@ -168,3 +168,56 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block
 #stageNote .s1 { font-size: clamp(24px, 6vw, 52px); font-weight: 900; color: #fff; text-shadow: 0 0 20px var(--neon), 3px 3px 0 #000; font-family: var(--font-comic), cursive; }
 #stageNote .s2 { font-size: 13px; letter-spacing: 3px; color: var(--gold); margin-top: 8px; }
 .credit { position: absolute; bottom: 6px; left: 0; right: 0; text-align: center; font-size: 9px; opacity: .5; }
+
+/* ---- Mobile warning overlay ---- */
+#mobile-warn {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #05060c;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 32px 24px;
+  gap: 20px;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #e9f0ff;
+}
+#mobile-warn .mw-icon { font-size: 64px; line-height: 1; }
+#mobile-warn .mw-title {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #fff;
+  text-shadow: 0 0 18px #39e6ff, 2px 2px 0 #000;
+  font-family: var(--font-comic), "Impact", cursive;
+}
+#mobile-warn .mw-sub {
+  font-size: 15px;
+  line-height: 1.7;
+  opacity: 0.88;
+  max-width: 320px;
+}
+#mobile-warn .mw-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(57,230,255,.1);
+  border: 1px solid #39e6ff44;
+  border-radius: 12px;
+  padding: 10px 18px;
+  font-size: 13px;
+  color: #39e6ff;
+}
+#mobile-warn .mw-credit {
+  font-size: 11px;
+  opacity: 0.4;
+  margin-top: 8px;
+}
+
+@media (max-width: 768px), (pointer: coarse) and (max-width: 1024px) {
+  #mobile-warn { display: flex; }
+  #stage { display: none; }
+}
